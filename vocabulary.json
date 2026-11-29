@@ -1134,5 +1134,9 @@
   "suits": {
     "ko": "우주복들",
     "definition": "Special clothing worn to protect the body in space."
+  },
+  "hi": {
+    "ko": "안녕",
+    "definition": "A friendly greeting."
   }
 }
