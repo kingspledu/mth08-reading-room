@@ -1138,5 +1138,17 @@
   "hi": {
     "ko": "안녕",
     "definition": "A friendly greeting."
+  },
+  "spun": {
+    "ko": "빙빙 돌았다",
+    "definition": "Turned around quickly."
+  },
+  "hooted": {
+    "ko": "부엉부엉 울었다",
+    "definition": "Made the low call of an owl."
+  },
+  "shake": {
+    "ko": "흔들리다",
+    "definition": "Move back and forth."
   }
 }
